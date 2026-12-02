@@ -53,7 +53,7 @@ export default function AboutPage() {
                                         <Linkedin className="h-5 w-5" />
                                         LinkedIn
                                     </Link>
-                                    <Link href="https://uttamgupta2712.github.io/profile/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-medium hover:text-primary transition-colors">
+                                    <Link href="https://uttamgupta2712.is-a.dev/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-medium hover:text-primary transition-colors">
                                         <Globe className="h-5 w-5" />
                                         Portfolio
                                     </Link>
@@ -66,7 +66,7 @@ export default function AboutPage() {
             <footer className="py-6 md:px-8 md:py-0 border-t mt-auto">
                 <div className="container flex flex-col items-center justify-between gap-4 md:h-24 md:flex-row">
                     <p className="text-center text-sm leading-loose text-muted-foreground md:text-left">
-                        Built by <span className="font-medium">Codemind Team</span>.
+                        Built by <span className="font-medium">Uttam Gupta</span>.
                     </p>
                     <div className="flex items-center gap-4">
                         <Link href="https://github.com/UTTAMGUPTA2712" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground">
@@ -77,7 +77,7 @@ export default function AboutPage() {
                             <Linkedin className="h-5 w-5" />
                             <span className="sr-only">LinkedIn</span>
                         </Link>
-                        <Link href="https://uttamgupta2712.github.io/profile/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground">
+                        <Link href="https://uttamgupta2712.is-a.dev/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground">
                             <User className="h-5 w-5" />
                             <span className="sr-only">Profile</span>
                         </Link>

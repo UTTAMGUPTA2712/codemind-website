@@ -6,7 +6,6 @@ import { Github, Zap, Shield, Database, Lock, Cpu, Download, FolderOpen, FileCod
 import Link from "next/link"
 import { DownloadSection } from "@/components/download-section"
 import { fetchLatestRelease } from "@/lib/github"
-import { AuthButtons } from "@/components/auth-buttons"
 
 export const revalidate = 3600 // Revalidate every hour
 
@@ -27,7 +26,18 @@ export default async function Home() {
               CodeMind runs 100% offline. Semantic search, chat, and analyze your repositories without your code ever leaving your machine.
             </p>
             <div className="space-x-4">
-              <AuthButtons />
+              <Button size="lg" asChild>
+                <Link href="#download">
+                  <Download className="mr-2 h-4 w-4" />
+                  Download
+                </Link>
+              </Button>
+              <Button variant="outline" size="lg" asChild>
+                <Link href="https://github.com/UTTAMGUPTA2712/codemind" target="_blank" rel="noopener noreferrer">
+                  <Github className="mr-2 h-4 w-4" />
+                  Source on GitHub
+                </Link>
+              </Button>
               <Button variant="outline" size="lg" asChild>
                 <Link href="#how-it-works">How it Works</Link>
               </Button>
@@ -141,7 +151,7 @@ export default async function Home() {
       <footer className="py-6 md:px-8 md:py-0 border-t">
         <div className="container flex flex-col items-center justify-between gap-4 md:h-24 md:flex-row">
           <p className="text-center text-sm leading-loose text-muted-foreground md:text-left">
-            Built by <Link href="/about" className="font-medium underline underline-offset-4">Codemind Team</Link>.
+            Built by <Link href="/about" className="font-medium underline underline-offset-4">Uttam Gupta</Link>.
           </p>
           <div className="flex items-center gap-4">
             <Link href="https://github.com/UTTAMGUPTA2712" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground">
@@ -152,7 +162,7 @@ export default async function Home() {
               <Linkedin className="h-5 w-5" />
               <span className="sr-only">LinkedIn</span>
             </Link>
-            <Link href="https://uttamgupta2712.github.io/profile/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground">
+            <Link href="https://uttamgupta2712.is-a.dev/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground">
               <User className="h-5 w-5" />
               <span className="sr-only">Profile</span>
             </Link>

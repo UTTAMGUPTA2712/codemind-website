@@ -1,13 +1,8 @@
-"use client"
-
 import Link from "next/link"
-import { useSession, signIn, signOut } from "next-auth/react"
-import { Button } from "@/components/ui/button"
 import Image from "next/image"
+import { Github } from "lucide-react"
 
 export function Navbar() {
-    const { data: session } = useSession()
-
     return (
         <nav className="border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
             <div className="container mx-auto flex h-14 items-center justify-between">
@@ -24,21 +19,15 @@ export function Navbar() {
                     <Link href="/changelog" className="text-sm font-medium hover:text-primary transition-colors">
                         Changelog
                     </Link>
-                    {session ? (
-                        <>
-                            <span className="text-sm text-muted-foreground hidden md:inline-block">
-                                Hi, {session.user?.name}
-                            </span>
-                            <Button variant="ghost" onClick={() => signOut()}>
-                                Logout
-                            </Button>
-                            <Button asChild>
-                                <Link href="/dashboard">Dashboard</Link>
-                            </Button>
-                        </>
-                    ) : (
-                        <Button onClick={() => signIn("github")}>Sign In</Button>
-                    )}
+                    <Link
+                        href="https://github.com/UTTAMGUPTA2712/codemind"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 text-sm font-medium hover:text-primary transition-colors"
+                    >
+                        <Github className="h-4 w-4" />
+                        GitHub
+                    </Link>
                 </div>
             </div>
         </nav>
